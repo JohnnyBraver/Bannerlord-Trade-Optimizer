@@ -1,1 +1,0 @@
-Automate trading and cargo liquidation. Purchases logistics supplies and evaluates profit margins dynamically.

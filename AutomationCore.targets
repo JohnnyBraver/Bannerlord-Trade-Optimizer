@@ -8,6 +8,6 @@
       <Private Condition="'$(IsTestProject)' != 'true'">false</Private>
     </ProjectReference>
     <None Include="$(CoreRoot)/**/*.cs" Exclude="$(CoreRoot)/obj/**;$(CoreRoot)/bin/**" Link="SettlementAutomationCore/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Condition="'$(IsTestProject)' == 'true'" />
-    <None Include="$(MSBuildThisFileDirectory)TradingOptimizer/**/*.cs" Exclude="$(MSBuildThisFileDirectory)TradingOptimizer/obj/**;$(MSBuildThisFileDirectory)TradingOptimizer/bin/**" Link="TradingOptimizer/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Condition="'$(IsTestProject)' == 'true'" />
+    <None Include="$(MSBuildThisFileDirectory)TradeOptimizer/**/*.cs" Exclude="$(MSBuildThisFileDirectory)TradeOptimizer/obj/**;$(MSBuildThisFileDirectory)TradeOptimizer/bin/**" Link="TradeOptimizer/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Condition="'$(IsTestProject)' == 'true'" />
   </ItemGroup>
 </Project>
