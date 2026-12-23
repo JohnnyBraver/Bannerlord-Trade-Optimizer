@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "TradeOptimizer",
+  "version": "1.0.1",
+  "tag": "TradeOptimizer-v1.0.1",
+  "commit": "124a82cc49258ee30bfa4de253fd59a38bb1c515",
+  "environmentCommit": "5553e12882929f4ce20f0ed6b49f055545121730",
+  "dotnetSdk": "8.0.403",
+  "nativeVersion": "v1.5.7",
+  "configuration": "Release",
+  "dependencyMode": "Development",
+  "dependencies": [
+    {
+      "id": "SettlementAutomationCore",
+      "repository": "Bannerlord-Automation-Core",
+      "version": "v0.7.2",
+      "commit": "072aff96a346dc99f7b37a06d88835d4515c514d"
+    }
+  ],
+  "package": {
+    "name": "TradeOptimizer-1.0.1.zip",
+    "sha256": "07B66A7E07C32320C6D503D8F45E11D4099A5E42BADCF5D0C9CFDB6340FCAF94"
+  },
+  "metadataSha256": "C20FCEF16BCC6C86D97D2D6638E411990E997D3DE6B1E6BFC80DB41253FC9DC9"
+}
