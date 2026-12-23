@@ -2,5 +2,7 @@
   <Import Project="$(BannerlordBuildProps)" />
   <ItemGroup>
     <ProjectReference Include="..\..\TradeOptimizer\TradeOptimizer.csproj" AdditionalProperties="SkipBannerlordModuleCopy=true" />
+    <None Include="../../TradeOptimizer/**/*.cs" Exclude="../../TradeOptimizer/obj/**;../../TradeOptimizer/bin/**" Link="TradeOptimizer/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../../Bannerlord-Automation-Core/SettlementAutomationCore/**/*.cs" Exclude="../../../Bannerlord-Automation-Core/SettlementAutomationCore/obj/**;../../../Bannerlord-Automation-Core/SettlementAutomationCore/bin/**" Link="SettlementAutomationCore/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
