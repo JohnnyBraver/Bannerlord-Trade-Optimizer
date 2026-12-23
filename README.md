@@ -2,6 +2,8 @@
 
 Automate profitable buy/sell market passes with reporting, cargo reserve, and commodity policies.
 
+[Development backlog](docs/backlog.md) contains open questions for future releases.
+
 ## Build and test
 
 Clone this repository as **Bannerlord-Trade-Optimizer** directly inside
