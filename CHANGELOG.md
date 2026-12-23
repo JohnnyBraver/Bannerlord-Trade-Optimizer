@@ -1,5 +1,10 @@
 # Changelog - Trade Optimizer
 
+## [v1.0.1] - 2026-12-23
+
+- Native and SandBoxCore remain required without fixed game version pins. Other dependency minimums are unchanged.
+- This GitHub-only maintenance release uses the shared Bannerlord build and packaging tools. No gameplay changes are intended.
+
 ## [v1.0.0] - 2026-12-20
 
 Compared with the published tag `TradeOptimizer-v0.7.0`. The minimum Settlement Automation Core version rises from **0.7.0 to 0.7.1** for purchase history, market previews and staged exchanges.
