@@ -2,6 +2,23 @@
 
 These are proposals and investigation notes. Reproduce reported behavior on a copied save before changing the implementation.
 
+## Investigate live caravan trade quotes
+
+Caravans can present unusually favorable sale offers. Investigate how the game
+calculates and exposes the prices displayed in the trade screen, including when
+the encounter is outside a settlement. Capture the live player-side sell and
+buy quotes and compare them with the displayed prices and confirmed transfers.
+Verify whether quotes remain flat across the available quantity and identify
+any merchant gold, stock or execution limits.
+
+Trace the inventory logic and UI price sources to determine why favorable
+offers may be missed or rejected by the optimizer. Distinguish executable
+caravan quotes from market comparison references and trade rumors. Evaluate
+how to use valid live quotes in sale decisions when category averages are
+unavailable, while preserving reserves, purchase-basis rules and existing
+execution safeguards. Add diagnostics and regression coverage for favorable,
+unfavorable and unsupported encounters before changing selection behavior.
+
 ## Reproduce village transaction reports
 
 The June 2026 report described an unchanged village purse after a sale.
